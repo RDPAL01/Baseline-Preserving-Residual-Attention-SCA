@@ -1,0 +1,22 @@
+{
+  "EXP_06_BaselinePreservingResidualAttention.keras": {
+    "size_bytes": 266682166,
+    "sha256": "b04c8b5c971f6cfa526ca54126f8a1fc1458f82fdae31a491903033b51e1127e"
+  },
+  "training_history.npy": {
+    "size_bytes": 517,
+    "sha256": "753a1221e8196e66d8ba79a344b16c711c966bdc0ed66254c8c39e477c05b83e"
+  },
+  "official_ascad_key_rank.npy": {
+    "size_bytes": 8433,
+    "sha256": "20543a20a809d8168f4c7c9353f9426c93e5b902802ad298a1a3b0a17b3b9bcc"
+  },
+  "experiment_config.json": {
+    "size_bytes": 1214,
+    "sha256": "be96ac5f4e8b2e09f18f90444aababc04d13d4a2a68b8fc5e6d057d76b3670bf"
+  },
+  "README.md": {
+    "size_bytes": 1933,
+    "sha256": "f1efed9b12db781a29decf9ad5376d2b4e03521a8281c216cf60c4046608eb56"
+  }
+}

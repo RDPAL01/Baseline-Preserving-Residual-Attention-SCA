@@ -1,0 +1,19 @@
+{
+  "experiment": "EXP-06D",
+  "architecture": "CNN + CBAM",
+  "dataset": "ASCADv1 Fixed-Key",
+  "target_byte": 2,
+  "real_key": 224,
+  "profiling_traces": 50000,
+  "training_traces": 45000,
+  "validation_traces": 5000,
+  "attack_traces": 10000,
+  "trainable_parameters": 33326,
+  "epochs": 5,
+  "batch_size": 200,
+  "learning_rate": 1e-05,
+  "optimizer": "RMSprop",
+  "first_rank_0": null,
+  "first_rank_1": null,
+  "final_rank_10000": 44
+}

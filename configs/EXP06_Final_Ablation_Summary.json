@@ -1,0 +1,43 @@
+{
+  "experiments": [
+    {
+      "Experiment": "EXP-06",
+      "Architecture": "CNN + Attention + Residual",
+      "Trainable Params": 513,
+      "First Rank-0": 200,
+      "Rank @ 10,000": 0
+    },
+    {
+      "Experiment": "EXP-06A",
+      "Architecture": "CNN + Attention",
+      "Trainable Params": 513,
+      "First Rank-0": null,
+      "Rank @ 10,000": 46
+    },
+    {
+      "Experiment": "EXP-06B",
+      "Architecture": "CNN + Residual",
+      "Trainable Params": 0,
+      "First Rank-0": null,
+      "Rank @ 10,000": 107
+    },
+    {
+      "Experiment": "EXP-06C",
+      "Architecture": "CNN + SE",
+      "Trainable Params": 33312,
+      "First Rank-0": null,
+      "Rank @ 10,000": 87
+    },
+    {
+      "Experiment": "EXP-06D",
+      "Architecture": "CNN + CBAM",
+      "Trainable Params": 33326,
+      "First Rank-0": null,
+      "Rank @ 10,000": 44
+    }
+  ],
+  "primary_exp06d_epochs": 5,
+  "exp06d_extended_epochs": 15,
+  "exp06d_5epoch_rank_10000": 44,
+  "exp06d_15epoch_rank_10000": 65
+}

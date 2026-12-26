@@ -1,0 +1,4 @@
+Experiment,Architecture,Trainable Params,First Rank-0,"Rank @ 10,000"
+EXP-06,CNN + Attention + Residual,513,200.0,0
+EXP-06A,CNN + Attention,513,,42
+EXP-06B,CNN + Residual,0,,103
